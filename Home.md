@@ -21,6 +21,8 @@ Core
   * "inheritance" with [struct](https://github.com/idaho-guy/go-learn/commit/4c3c971330f38fd8b79b4daf67097d12d3244d05); [anonymous]
 (https://github.com/idaho-guy/go-learn/commit/5e0c778d271812c918299272f7c2c99ff5810b31)
   * [Note](https://github.com/idaho-guy/go-learn/commit/57a41ccfc752cc82badbc1f8e58a6f5e2d21aeef) struct
+  * [Todo](https://github.com/idaho-guy/go-learn/commit/167728223b9ed157334dfc389e46b168a2dec448) struct
+  * use common [interface](https://github.com/idaho-guy/go-learn/commit/5b449c25d7c2ea897a6a59a482bf3ad8008a479d) for Note and Todo
 * "inherit" from string and add [method](https://github.com/idaho-guy/go-learn/commit/c3fb552775a09d8d15c09336b657a247eeb04fae)
 * use [bufio](https://github.com/idaho-guy/go-learn/commit/9ac4793af372adea4925fc0c4d8eabcb9c46bafc) to read long strings
 * for json marshalling fields need to be [public](https://github.com/idaho-guy/go-learn/commit/e7fb07766d95f460693128a8bf4801dbfcaeb530) OR use struct [tags](https://github.com/idaho-guy/go-learn/commit/ddb87ad52e6a70e9a7f4089e99c73831b597b617)
