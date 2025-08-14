@@ -38,4 +38,10 @@ Core
     * changing slice changes original [array](https://github.com/idaho-guy/go-learn/commit/7db9989b959c3dc47cd0f719073e69a9cae20b67)
     * len and cap [functions](https://github.com/idaho-guy/go-learn/commit/ab484597c4f019a9b4cc6d656e468a3c0afeded2)
     * [exercises](https://github.com/idaho-guy/go-learn/commit/3aca32b26bb82fbc582f3ef0c00defd1d5a96211)
-    * add array to array using [...](https://github.com/idaho-guy/go-learn/commit/b73da0888212c68c6dfd1752f070b067063d69ee)
+    * add array to array using [... syntax](https://github.com/idaho-guy/go-learn/commit/b73da0888212c68c6dfd1752f070b067063d69ee)
+    * use [make](https://github.com/idaho-guy/go-learn/commit/fba4c848a16b9889a2b9137c388320552788aff1)
+  * maps
+    * [create](https://github.com/idaho-guy/go-learn/commit/8905af7bfbbc3fef331a67f4f22b94197999dc3a) update and delete
+    * use [make](https://github.com/idaho-guy/go-learn/commit/c16ad2e5aaa5681b201124342e70b0b81b698aca)
+* use [alias](https://github.com/idaho-guy/go-learn/commit/fcc7c1f8a6a7443f031879554c4f0417ca451bc1) to simplify code
+* for [loops](https://github.com/idaho-guy/go-learn/commit/2b41905052d1a690d4bb72bd0920410d4f5a82d6)
