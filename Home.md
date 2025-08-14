@@ -44,4 +44,4 @@ Core
     * [create](https://github.com/idaho-guy/go-learn/commit/8905af7bfbbc3fef331a67f4f22b94197999dc3a) update and delete
     * use [make](https://github.com/idaho-guy/go-learn/commit/c16ad2e5aaa5681b201124342e70b0b81b698aca)
 * use [alias](https://github.com/idaho-guy/go-learn/commit/fcc7c1f8a6a7443f031879554c4f0417ca451bc1) to simplify code
-* for [loops](https://github.com/idaho-guy/go-learn/commit/2b41905052d1a690d4bb72bd0920410d4f5a82d6)
+* for [loops](https://github.com/idaho-guy/go-learn/commit/2b41905052d1a690d4bb72bd0920410d4f5a82d6); infinite [loop](https://github.com/idaho-guy/go-learn/blob/main/go-basics/bank/bank.go#L21) - no while loop in go
