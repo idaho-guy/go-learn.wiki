@@ -35,3 +35,7 @@ Core
   * arrays
     * [creation](https://github.com/idaho-guy/go-learn/commit/19cd4d0354c99f874f078055bfcec11a14a99e0f)
     * slice [examples](https://github.com/idaho-guy/go-learn/commit/f0eff900e299180a1d148695748d120228afc359)
+    * changing slice changes original [array](https://github.com/idaho-guy/go-learn/commit/7db9989b959c3dc47cd0f719073e69a9cae20b67)
+    * len and cap [functions](https://github.com/idaho-guy/go-learn/commit/ab484597c4f019a9b4cc6d656e468a3c0afeded2)
+    * [exercises](https://github.com/idaho-guy/go-learn/commit/3aca32b26bb82fbc582f3ef0c00defd1d5a96211)
+    * add array to array using [...](https://github.com/idaho-guy/go-learn/commit/b73da0888212c68c6dfd1752f070b067063d69ee)
