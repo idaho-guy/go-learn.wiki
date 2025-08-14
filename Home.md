@@ -18,4 +18,9 @@ Core
   * add method to [struct](https://github.com/idaho-guy/go-learn/commit/6e7afaf4b71908b42a1129555f73c282d535c390)
   * add method with pointer to [struct](https://github.com/idaho-guy/go-learn/commit/90fbc74154b0c517d63d4a23addfa52806e2bdf1) so no copy is made and content is changed
   * validate struct on [creation](https://github.com/idaho-guy/go-learn/commit/ad24a8b7b3cc14a2fc1da5ae618dcb3541e98574)
-  * "inheritance" with [struct](https://github.com/idaho-guy/go-learn/commit/4c3c971330f38fd8b79b4daf67097d12d3244d05); [anonymous](https://github.com/idaho-guy/go-learn/commit/5e0c778d271812c918299272f7c2c99ff5810b31)
+  * "inheritance" with [struct](https://github.com/idaho-guy/go-learn/commit/4c3c971330f38fd8b79b4daf67097d12d3244d05); [anonymous]
+(https://github.com/idaho-guy/go-learn/commit/5e0c778d271812c918299272f7c2c99ff5810b31)
+  * [Note](https://github.com/idaho-guy/go-learn/commit/57a41ccfc752cc82badbc1f8e58a6f5e2d21aeef) struct
+* "inherit" from string and add [method](https://github.com/idaho-guy/go-learn/commit/c3fb552775a09d8d15c09336b657a247eeb04fae)
+* use [bufio](https://github.com/idaho-guy/go-learn/commit/9ac4793af372adea4925fc0c4d8eabcb9c46bafc) to read long strings
+* for json marshalling fields need to be [public](https://github.com/idaho-guy/go-learn/commit/e7fb07766d95f460693128a8bf4801dbfcaeb530) OR use struct [tags](https://github.com/idaho-guy/go-learn/commit/ddb87ad52e6a70e9a7f4089e99c73831b597b617)
