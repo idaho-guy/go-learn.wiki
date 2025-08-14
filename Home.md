@@ -15,3 +15,7 @@ Core
   * write over value in [memory](https://github.com/idaho-guy/go-learn/commit/17bd2f873a17eea44803aa0070b7d3dd4e982c9c)
 * [struct](https://github.com/idaho-guy/go-learn/commit/e3f623816a7bb407b478f99280e70e8f21d990ce)
   * pass pointer to [struct](https://github.com/idaho-guy/go-learn/commit/17bd2f873a17eea44803aa0070b7d3dd4e982c9c)
+  * add method to [struct](https://github.com/idaho-guy/go-learn/commit/6e7afaf4b71908b42a1129555f73c282d535c390)
+  * add method with pointer to [struct](https://github.com/idaho-guy/go-learn/commit/90fbc74154b0c517d63d4a23addfa52806e2bdf1) so no copy is made and content is changed
+  * validate struct on [creation](https://github.com/idaho-guy/go-learn/commit/ad24a8b7b3cc14a2fc1da5ae618dcb3541e98574)
+  * "inheritance" with [struct](https://github.com/idaho-guy/go-learn/commit/4c3c971330f38fd8b79b4daf67097d12d3244d05); [anonymous](https://github.com/idaho-guy/go-learn/commit/5e0c778d271812c918299272f7c2c99ff5810b31)
