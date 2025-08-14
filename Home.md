@@ -27,3 +27,11 @@ Core
 * "inherit" from string and add [method](https://github.com/idaho-guy/go-learn/commit/c3fb552775a09d8d15c09336b657a247eeb04fae)
 * use [bufio](https://github.com/idaho-guy/go-learn/commit/9ac4793af372adea4925fc0c4d8eabcb9c46bafc) to read long strings
 * for json marshalling fields need to be [public](https://github.com/idaho-guy/go-learn/commit/e7fb07766d95f460693128a8bf4801dbfcaeb530) OR use struct [tags](https://github.com/idaho-guy/go-learn/commit/ddb87ad52e6a70e9a7f4089e99c73831b597b617)
+* func that can take any [argument](https://github.com/idaho-guy/go-learn/commit/4b1f14308f7475e1ae72dfc93b82272c6b83fa89) type
+* determine [type](https://github.com/idaho-guy/go-learn/commit/471e7476a05ef996a1863b77a84d42a7fc73d34e) of object
+* demonstrate [casting](https://github.com/idaho-guy/go-learn/commit/97993c70e75aa0c40b6dafc4851b551f153535cb)
+* [generics](https://github.com/idaho-guy/go-learn/commit/6feb0706320e6d6c4c460e7a2bf078edf9cb729d)
+* Collections
+  * arrays
+    * [creation](https://github.com/idaho-guy/go-learn/commit/19cd4d0354c99f874f078055bfcec11a14a99e0f)
+    * slice [examples](https://github.com/idaho-guy/go-learn/commit/f0eff900e299180a1d148695748d120228afc359)
