@@ -2,6 +2,7 @@
 * [go-dev](https://go.dev/)
   * [Playground](https://go.dev/play/)
 * go [repo](https://cs.opensource.google/go/go)
+* gin [framework](https://pkg.go.dev/github.com/gin-gonic/gin#section-readme)
 
 ```
 go mod init example.com/projectName
