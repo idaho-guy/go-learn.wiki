@@ -4,6 +4,7 @@
 * go [repo](https://cs.opensource.google/go/go)
 * gin [framework](https://pkg.go.dev/github.com/gin-gonic/gin#section-readme)
 * go-sqlite3 [framework](https://pkg.go.dev/github.com/mattn/go-sqlite3)
+* [jwt](https://github.com/golang-jwt/jwt)
 
 ```
 go mod init example.com/projectName
