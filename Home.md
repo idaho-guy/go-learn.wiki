@@ -3,6 +3,7 @@
   * [Playground](https://go.dev/play/)
 * go [repo](https://cs.opensource.google/go/go)
 * gin [framework](https://pkg.go.dev/github.com/gin-gonic/gin#section-readme)
+* go-sqlite3 [framework](https://pkg.go.dev/github.com/mattn/go-sqlite3)
 
 ```
 go mod init example.com/projectName
