@@ -47,6 +47,7 @@ Build artifact
 ```
 # Environt variables required
 GOARCH=amd64 GOOS=linux go build
+zip myFunc.zip bootstrap  
 ```
 
 Create an SQS Queue
