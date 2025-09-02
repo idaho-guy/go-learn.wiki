@@ -43,6 +43,12 @@ require (
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
 )
 ```
+
+Create Lambda
+
+<img width="1470" height="697" alt="image" src="https://github.com/user-attachments/assets/1c3eba13-ab21-4e57-a1e0-5222ad509dbf" />
+
+
 Build artifact
 ```
 # Environt variables required
@@ -50,7 +56,15 @@ GOARCH=amd64 GOOS=linux go build
 zip myFunc.zip bootstrap  
 ```
 
+Upload myFunc.zip
+
+<img width="1474" height="209" alt="image" src="https://github.com/user-attachments/assets/e05da189-44ed-4cca-af99-5a693b8faa50" />
+
+
 Create an SQS Queue
+
+<img width="1284" height="569" alt="image" src="https://github.com/user-attachments/assets/c88ca16a-d410-4110-9daa-535db434e500" />
+
 
 Create execution role for lambda (should be more refined)
 
@@ -63,4 +77,9 @@ Lambda should be triggered by SQS for this example
 Send message on SQS Queue
 
 <img width="823" height="689" alt="image" src="https://github.com/user-attachments/assets/6b63f237-a7d8-4039-901f-fc55089752f7" />
+
+See log message
+
+<img width="1188" height="631" alt="image" src="https://github.com/user-attachments/assets/2df48cc4-9bcd-4b67-a961-9773dcb9e22d" />
+
 
